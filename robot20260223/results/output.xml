@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.1 (Python 3.13.5 on win32)" generated="2026-02-23T09:28:43.887367" rpa="false" schemaversion="5">
+<suite id="s1" name="Robot20260223" source="C:\Users\GulyasBenedek\Downloads\robot20260223">
+<suite id="s1-s1" name="Cart" source="C:\Users\GulyasBenedek\Downloads\robot20260223\cart.robot">
+<test id="s1-s1-t1" name="Check the product's price in shopping cart" line="62">
+<kw name="Login to Saucedemo mainpage">
+<kw name="Open Browser" owner="Selenium2Library">
+<msg time="2026-02-23T09:28:44.162764" level="INFO">Opening browser 'firefox' to base url 'https://www.saucedemo.com/'.</msg>
+<arg>https://www.saucedemo.com/</arg>
+<arg>firefox</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-02-23T09:28:44.162459" elapsed="5.847224"/>
+</kw>
+<kw name="Input Text" owner="Selenium2Library">
+<msg time="2026-02-23T09:28:50.010603" level="INFO">Typing text 'standard_user' into text field 'id:user-name'.</msg>
+<arg>id:user-name</arg>
+<arg>standard_user</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-23T09:28:50.009998" elapsed="0.133701"/>
+</kw>
+<kw name="Input Password" owner="Selenium2Library">
+<msg time="2026-02-23T09:28:50.144328" level="INFO">Typing password into text field 'id:password'.</msg>
+<msg time="2026-02-23T09:28:50.165310" level="INFO">Temporally setting log level to: NONE</msg>
+<arg>id:password</arg>
+<arg>secret_sauce</arg>
+<doc>Types the given password into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-23T09:28:50.143958" elapsed="0.049169"/>
+</kw>
+<kw name="Click Button" owner="Selenium2Library">
+<msg time="2026-02-23T09:28:50.193797" level="INFO">Clicking button 'id:login-button'.</msg>
+<arg>id:login-button</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-23T09:28:50.193376" elapsed="0.141219"/>
+</kw>
+<status status="PASS" start="2026-02-23T09:28:44.161598" elapsed="6.173421"/>
+</kw>
+<kw name="Click Element" owner="Selenium2Library">
+<msg time="2026-02-23T09:28:50.336320" level="INFO">Clicking element 'id:add-to-cart-sauce-labs-backpack'.</msg>
+<arg>id:add-to-cart-sauce-labs-backpack</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-23T09:28:50.335742" elapsed="0.133021"/>
+</kw>
+<kw name="Verify Cart Item Price">
+<kw name="Get Text" owner="Selenium2Library">
+<msg time="2026-02-23T09:28:50.487001" level="INFO">${item_price} = $29.99</msg>
+<var>${item_price}</var>
+<arg>class:inventory_item_price</arg>
+<doc>Returns the text value of the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-23T09:28:50.469858" elapsed="0.017904"/>
+</kw>
+<kw name="Should Be Equal As Strings" owner="BuiltIn">
+<arg>${item_price}</arg>
+<arg>${expected_price}</arg>
+<doc>Fails if objects are unequal after converting them to strings.</doc>
+<status status="PASS" start="2026-02-23T09:28:50.488237" elapsed="0.000860"/>
+</kw>
+<arg>$29.99</arg>
+<status status="PASS" start="2026-02-23T09:28:50.469278" elapsed="0.020024"/>
+</kw>
+<status status="PASS" start="2026-02-23T09:28:44.158180" elapsed="6.331423"/>
+</test>
+<status status="PASS" start="2026-02-23T09:28:43.929819" elapsed="6.563574"/>
+</suite>
+<status status="PASS" start="2026-02-23T09:28:43.892566" elapsed="6.604294"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Robot20260223" id="s1" pass="1" fail="0" skip="0">Robot20260223</stat>
+<stat name="Cart" id="s1-s1" pass="1" fail="0" skip="0">Robot20260223.Cart</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
